@@ -1,4 +1,0 @@
----
-layout: default
----
-<article class="case"><a class="under" href="{{ '/#work' | relative_url }}">← All work</a><p class="eyebrow">{{ page.category }} · {{ page.year }}</p><h1>{{ page.title }}</h1><p class="lead">{{ page.summary }}</p><div class="casefacts"><div><span>Role</span><strong>{{ page.role }}</strong></div><div><span>Methods</span><strong>{{ page.methods }}</strong></div><div><span>Scope / outcome</span><strong>{{ page.metric }} {{ page.metric_label }}</strong></div></div><div class="art {{ page.tone }} caseart">{% if page.image %}<img src="{{ page.image | relative_url }}" alt="{{ page.image_alt | escape }}">{% else %}<span class="placeholder">Hero image / research figure</span>{% endif %}</div><div class="prose">{{ content }}</div><a class="under" href="{{ '/#work' | relative_url }}">← Back to selected work</a></article>
