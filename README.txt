@@ -1,0 +1,1 @@
+Version 31. Deploy index.html, case-studies.html, project-1.html through project-4.html, and cv.html at the repository root. demo.html is a standalone preview. Edit CV content in cv.html; set cvPdf near the end of cv.html to assets/Julia-Petrie-CV.pdf after uploading your PDF. Profile links are configured in index.html. Previous version preserved.
