@@ -1,41 +1,18 @@
-# About Me
+# Portfolio starter
 
-I'm a researcher and designer pursuing an MSc in Computer
-Science at the University of British Columbia, specializing
-in Human–Computer Interaction, UX Research, Interaction
-Design, and Data Visualization.
+A GitHub Pages / Jekyll portfolio with editable Markdown content, classic case studies and subtle glass styling.
 
-My work explores how people understand and interact with
-emerging technologies, with a particular focus on AI
-transparency and human-centred design.
+## Publish
 
-## Selected Work
+Upload the contents of this folder (not the enclosing folder) to the root of your GitHub Pages repository. In Settings → Pages choose Deploy from a branch, main, / (root). If replacing an older site, remove or rename its index.html so it does not compete with index.md. Do not add a .nojekyll file. If one exists, remove it.
 
-### Child-Centred AI Transparency
-Designing interactive visualizations to help children
-understand their conversations with AI.
+## Edit
 
-### AI Safety and Digital Transparency
-Developing interactive learning experiences informed by
-real-world AI incidents.
+- `_config.yml`: name and site description.
+- `index.md`: introduction, metrics, portrait and contact.
+- `about.md`: biography, CV, publications.
+- `_projects/project-1.md` etc.: case studies. Duplicate a project file and change its order to add more.
+- `assets/css/style.css`: colors and styling.
+- `assets/images/`: add your own images. Set `image: /assets/images/filename.jpg` and `image_alt: Description` in the project front matter. Set the portrait similarly in index.md.
 
-### Humanoid Robots in Shared Spaces
-Investigating student perceptions, comfort, and acceptance
-of humanoid robots on university campuses.
-
-### Augmented Reality Visualization
-Exploring how visual encodings influence the
-interpretability of information in augmented reality.
-
-### Visual Design and Branding
-A collection of branding, graphic design, and digital
-communication projects.
-
-## Research Affiliations
-
-- [Okanagan Visualization & Interaction Lab](https://ovi.ok.ubc.ca/)
-- [Digital Transparency Cluster](https://digital-transparency.ok.ubc.ca/)
-
-## Contact
-
-[GitHub](https://github.com/juliapetrie)
+Markdown is rendered by Jekyll; GitHub's normal file preview will not show the designed website. Use your published Pages URL. Fonts are loaded from Google Fonts with local fallbacks. No JavaScript or external build framework required.

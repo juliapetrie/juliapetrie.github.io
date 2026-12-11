@@ -1,4 +1,13 @@
-theme: jekyll-theme-minimal
-title: Julia Petrie
-description: UX Research | Interaction Design | Data Visualization
-show_downloads: false
+title: Your Name
+description: UX researcher and designer
+markdown: kramdown
+collections:
+  projects:
+    output: true
+    permalink: /work/:name/
+defaults:
+  - scope:
+      path: ''
+      type: projects
+    values:
+      layout: project
